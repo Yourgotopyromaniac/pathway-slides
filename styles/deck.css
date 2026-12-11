@@ -633,31 +633,31 @@ img {
   background: var(--brand-ink);
   opacity: 0.25;
 }
-/* Leader lines run from each ring's top (x = 350) to the label column (x = 760) */
+/* Leader lines run from each ring's top (x = 350) to the label column (x = 704) */
 .market__label--tam {
   left: 350px;
   top: 0;
 }
 .market__label--tam::before {
-  width: 386px;
+  width: 330px;
 }
 .market__label--sam {
   left: 350px;
   top: 230px;
 }
 .market__label--sam::before {
-  width: 386px;
+  width: 330px;
 }
 .market__label--som {
   left: 350px;
   top: 440px;
 }
 .market__label--som::before {
-  width: 386px;
+  width: 330px;
 }
 .market__figure {
   font-family: var(--font-display);
-  font-size: 76px;
+  font-size: 66px;
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.02em;
@@ -673,10 +673,17 @@ img {
 .market__desc {
   display: block;
   margin-top: 4px;
-  max-width: 300px;
+  max-width: 400px;
   font-size: 22px;
   line-height: 1.35;
   color: var(--ink-subtle);
+}
+.market__count {
+  display: block;
+  margin-top: 6px;
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--brand-600);
 }
 
 /* 05 — Competitors */

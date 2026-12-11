@@ -4,7 +4,7 @@ Guidance for working on the Pathway pitch deck. Read this before writing copy or
 
 ## What this is
 
-The slides for Pathway's Checkpoint 3 presentation at the Rise Academy Startup Sim. They take 2 minutes and then hand over to a live demo of the product. A presenter talks over every slide, so the slides back up what is said rather than repeat it.
+The slides for Pathway's Demo Day presentation at the Rise Academy Startup Sim. They take 2 minutes and then hand over to a live demo of the product. A presenter talks over every slide, so the slides back up what is said rather than repeat it.
 
 Plain HTML, CSS and JS: `index.html` holds the slides, `styles/deck.css` the styles, `scripts/deck.js` the navigation and timer, `scripts/team.js` the team. No build step; Vite is only a dev server. See `README.md` for running and editing.
 

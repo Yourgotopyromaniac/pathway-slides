@@ -987,12 +987,12 @@ img {
   display: flex;
   align-items: flex-start;
   gap: 18px;
-  height: 102px;
+  height: 112px;
 }
 .member__frame {
   flex: none;
-  width: 84px;
-  height: 84px;
+  width: 100px;
+  height: 100px;
   padding: 4px;
   border-radius: 50%;
   background: var(--tone-soft);
@@ -1010,7 +1010,7 @@ img {
 }
 .member__text {
   min-width: 0;
-  padding-top: 6px;
+  padding-top: 12px;
 }
 .member__name {
   font-size: 25px;

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pathway</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles/deck.css" />
+  </head>
+  <body>
+    <!-- Icons used in the comparison table -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-yes" viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="20" fill="currentColor" />
+        <path d="M12 20.5l5.5 5.5L28.5 14" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-yes-inverse" viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="20" fill="#fff" />
+        <path d="M12 20.5l5.5 5.5L28.5 14" fill="none" stroke="#7f52c6" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-part" viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="4" />
+        <path d="M20 2a18 18 0 0 1 0 36z" fill="currentColor" />
+      </symbol>
+      <symbol id="i-no" viewBox="0 0 40 40">
+        <path d="M13 20h14" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+      </symbol>
+    </svg>
+
+    <main class="viewport">
+      <div class="stage" id="stage">
+        <!-- 01 Title -->
+        <section class="slide s-title" data-chrome="none" data-seconds="5" aria-label="Title">
+          <div class="s-title__top">
+            <img class="s-title__logo rise" style="--i: 0" src="assets/img/logo-nav.svg" alt="Pathway" />
+            <h1 class="h1 rise" style="--i: 1">
+              <span class="line">Checkpoint 3 <img src="assets/img/hero-icon-briefcase.svg" alt="" /></span>
+              <span class="line">Presentation <img src="assets/img/hero-icon-send.svg" alt="" /></span>
+            </h1>
+            <p class="lede rise" style="--i: 2">Pathway helps students and graduates explore careers and plan their next steps.</p>
+          </div>
+
+          <div class="hero-stage" aria-hidden="true">
+            <img class="cloud" src="assets/img/hero-cloud-back.webp" alt="" />
+            <img class="cloud" src="assets/img/hero-cloud-front.webp" alt="" />
+          </div>
+
+          <p class="s-title__meta s-title__meta--left rise" style="--i: 0">Rise Academy Startup Sim</p>
+          <p class="s-title__meta s-title__meta--right rise" style="--i: 0">December 2026</p>
+        </section>
+
+        <!-- 02 Problem -->
+        <section class="slide s-problem grid-paper" data-seconds="15" aria-label="The problem">
+          <div class="content">
+            <p class="eyebrow rise" style="--i: 0"><span class="eyebrow__num">01</span> The problem</p>
+            <h2 class="h2 rise" style="--i: 1">Choosing a career shouldn't feel like <em>guessing.</em></h2>
+            <ol class="pains">
+              <li class="rise" style="--i: 2">
+                <span class="pains__num">01</span>
+                <span>Advice is scattered across videos, threads and blogs.</span>
+              </li>
+              <li class="rise" style="--i: 3">
+                <span class="pains__num">02</span>
+                <span>Salary and demand claims rarely show a source.</span>
+              </li>
+              <li class="rise" style="--i: 4">
+                <span class="pains__num">03</span>
+                <span>Nobody tells you what to learn first, or next.</span>
+              </li>
+            </ol>
+          </div>
+
+          <div class="corkboard rise" style="--i: 2" aria-hidden="true">
+            <img class="corkboard__board" src="assets/img/feature-corkboard.webp" alt="" />
+            <img class="corkboard__note corkboard__note--1" src="assets/img/feature-note-1.webp" alt="" />
+            <img class="corkboard__note corkboard__note--2" src="assets/img/feature-note-2.webp" alt="" />
+            <img class="corkboard__note corkboard__note--3" src="assets/img/feature-note-3.webp" alt="" />
+            <div class="corkboard__question">?</div>
+          </div>
+        </section>
+
+        <!-- 03 Value proposition -->
+        <section class="slide s-value" data-seconds="15" aria-label="Value proposition">
+          <img class="s-value__wave" src="assets/img/cta-wave.svg" alt="" aria-hidden="true" />
+          <img class="s-value__keychain" src="assets/img/cta-keychain.webp" alt="" aria-hidden="true" />
+
+          <div class="content">
+            <p class="eyebrow rise" style="--i: 0"><span class="eyebrow__num">02</span> Value proposition</p>
+            <h2 class="h2 rise" style="--i: 1">From <em>“I'm not sure”</em> to a clear plan.</h2>
+          </div>
+
+          <ul class="pillars">
+            <li class="pillar rise" style="--i: 2">
+              <div class="squircle"><img src="assets/img/explore-pill-explore.svg" alt="" /></div>
+              <h3>Understand the role</h3>
+              <p>What the job involves and what the data says, with sources.</p>
+            </li>
+            <li class="pillar rise" style="--i: 3">
+              <div class="squircle"><img src="assets/img/explore-pill-plan.svg" alt="" /></div>
+              <h3>Learn in the right order</h3>
+              <p>A roadmap that starts where you are and tells you what's next.</p>
+            </li>
+            <li class="pillar rise" style="--i: 4">
+              <div class="squircle" style="background: #e6f9ef"><img src="assets/img/logo-mark-green.svg" alt="" /></div>
+              <h3>Take the first step</h3>
+              <p>Track progress and find openings linked to your career.</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 04 Market size -->
+        <section class="slide s-market" data-seconds="15" aria-label="Market size">
+          <div class="content">
+            <p class="eyebrow rise" style="--i: 0"><span class="eyebrow__num">03</span> Market size</p>
+            <h2 class="h2 rise" style="--i: 1">Starting with students <em>in Nigeria.</em></h2>
+            <p class="lede rise" style="--i: 2">785,259 new undergraduates started at Nigerian universities in 2019 alone.</p>
+          </div>
+
+          <div class="market" aria-label="Market size rings">
+            <div class="market__ring market__ring--tam rise" style="--i: 2"></div>
+            <div class="market__ring market__ring--sam rise" style="--i: 3"></div>
+            <div class="market__ring market__ring--som rise" style="--i: 4"></div>
+
+            <div class="market__label market__label--tam rise" style="--i: 3">
+              <div>
+                <span class="market__figure">1.85M</span>
+                <span class="market__tag">TAM</span>
+                <span class="market__desc">Full-time undergraduates in Nigeria</span>
+              </div>
+            </div>
+            <div class="market__label market__label--sam rise" style="--i: 4">
+              <div>
+                <span class="market__figure">541K</span>
+                <span class="market__tag">SAM</span>
+                <span class="market__desc">Studying computing, engineering or sciences</span>
+              </div>
+            </div>
+            <div class="market__label market__label--som rise" style="--i: 5">
+              <div>
+                <span class="market__figure">97K</span>
+                <span class="market__tag">SOM</span>
+                <span class="market__desc">Computing students, our first focus</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="footnote rise" style="--i: 6">Source: National Universities Commission, Nigerian University System Statistical Digest 2019 · full-time undergraduate enrolment, 2019 · Nigeria</p>
+        </section>
+
+        <!-- 05 Competitors -->
+        <section class="slide s-compete" data-seconds="15" aria-label="Competitors">
+          <div class="content">
+            <p class="eyebrow rise" style="--i: 0"><span class="eyebrow__num">04</span> Competitors</p>
+            <h2 class="h2 rise" style="--i: 1">Others solve a piece. <em>We join them up.</em></h2>
+          </div>
+
+          <div class="compare rise" style="--i: 2" aria-label="Feature comparison">
+            <div class="compare__col compare__col--labels">
+              <div class="compare__cell compare__head"></div>
+              <div class="compare__cell">Sourced career &amp; pay data</div>
+              <div class="compare__cell">Ordered learning roadmap</div>
+              <div class="compare__cell">Skill check &amp; starting point</div>
+              <div class="compare__cell">Progress tracking</div>
+              <div class="compare__cell">Openings linked to careers</div>
+            </div>
+
+            <div class="compare__col compare__col--us">
+              <div class="compare__cell compare__head"><img src="assets/img/logo-white.svg" alt="Pathway" /></div>
+              <div class="compare__cell"><svg class="mark"><use href="#i-yes-inverse" /></svg></div>
+              <div class="compare__cell"><svg class="mark"><use href="#i-yes-inverse" /></svg></div>
+              <div class="compare__cell"><svg class="mark"><use href="#i-yes-inverse" /></svg></div>
+              <div class="compare__cell"><svg class="mark"><use href="#i-yes-inverse" /></svg></div>
+              <div class="compare__cell"><svg class="mark"><use href="#i-yes-inverse" /></svg></div>
+            </div>
+
+            <div class="compare__col">
+              <div class="compare__cell compare__head">Coursera<small>Course platform</small></div>
+              <div class="compare__cell"><svg class="mark mark--part"><use href="#i-part" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--yes"><use href="#i-yes" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--yes"><use href="#i-yes" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+            </div>
+            <div class="compare__col">
+              <div class="compare__cell compare__head">roadmap.sh<small>Free roadmaps</small></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--yes"><use href="#i-yes" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--yes"><use href="#i-yes" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+            </div>
+            <div class="compare__col">
+              <div class="compare__cell compare__head">Jobberman<small>Job board</small></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--yes"><use href="#i-yes" /></svg></div>
+            </div>
+            <div class="compare__col">
+              <div class="compare__cell compare__head">ALX Africa<small>Tech training</small></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--part"><use href="#i-part" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--no"><use href="#i-no" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--part"><use href="#i-part" /></svg></div>
+              <div class="compare__cell"><svg class="mark mark--part"><use href="#i-part" /></svg></div>
+            </div>
+          </div>
+
+          <p class="footnote rise" style="--i: 3">From each product's public pages, checked December 2026 · Partly: offered with limits, such as US-only pay data</p>
+        </section>
+
+        <!-- 06 Standout features -->
+        <section class="slide s-features" data-seconds="20" aria-label="Standout features">
+          <div class="content">
+            <p class="eyebrow rise" style="--i: 0"><span class="eyebrow__num">05</span> Standout features</p>
+            <h2 class="h2 rise" style="--i: 1">What you need to <em style="color: #00a651">choose, plan and start.</em></h2>
+          </div>
+
+          <ol class="features">
+            <li class="feature rise" style="--i: 2">
+              <img class="feature__card" src="assets/img/step-card.webp" alt="" />
+              <img class="feature__clip" src="assets/img/step-clip.webp" alt="" />
+              <div class="feature__body">
+                <img class="feature__icon" src="assets/img/career-ux.svg" alt="" />
+                <span class="feature__num">01</span>
+                <h3>Career explorer</h3>
+                <p>Roles, outlook and pay, each with its source.</p>
+              </div>
+            </li>
+            <li class="feature rise" style="--i: 3">
+              <img class="feature__card" src="assets/img/step-card.webp" alt="" />
+              <img class="feature__clip" src="assets/img/step-clip.webp" alt="" />
+              <div class="feature__body">
+                <img class="feature__icon" src="assets/img/career-pm.svg" alt="" />
+                <span class="feature__num">02</span>
+                <h3>Ordered roadmaps</h3>
+                <p>Stages, steps and curated resources, in order.</p>
+              </div>
+            </li>
+            <li class="feature rise" style="--i: 4">
+              <img class="feature__card" src="assets/img/step-card.webp" alt="" />
+              <img class="feature__clip" src="assets/img/step-clip.webp" alt="" />
+              <div class="feature__body">
+                <img class="feature__icon" src="assets/img/career-fullstack.svg" alt="" />
+                <span class="feature__num">03</span>
+                <h3>Skill check</h3>
+                <p>Mark the skills you have and get a place to start.</p>
+              </div>
+            </li>
+            <li class="feature rise" style="--i: 5">
+              <img class="feature__card" src="assets/img/step-card.webp" alt="" />
+              <img class="feature__clip" src="assets/img/step-clip.webp" alt="" />
+              <div class="feature__body">
+                <img class="feature__icon" src="assets/img/career-data.svg" alt="" />
+                <span class="feature__num">04</span>
+                <h3>Track &amp; apply</h3>
+                <p>Track how far you've come, then apply.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <!-- 07 Traction and roadmap. Optional: cut it first if over time -->
+        <section class="slide s-traction grid-paper" data-seconds="15" aria-label="Traction and roadmap">
+          <div class="content">
+            <p class="eyebrow rise" style="--i: 0"><span class="eyebrow__num">06</span> Traction &amp; roadmap</p>
+            <h2 class="h2 rise" style="--i: 1">Where we are,<br /><em>where we're going.</em></h2>
+          </div>
+
+          <ul class="metrics">
+            <li class="metric rise" style="--i: 2">
+              <div class="metric__value">6</div>
+              <div class="metric__label">Careers live</div>
+            </li>
+            <li class="metric rise" style="--i: 3">
+              <div class="metric__value">2</div>
+              <div class="metric__label">Apps at launch: web &amp; Android</div>
+            </li>
+          </ul>
+
+          <ol class="timeline">
+            <li class="is-now rise" style="--i: 5">
+              <div class="timeline__node"></div>
+              <p class="timeline__when">Now</p>
+              <h3>Nigeria pilot</h3>
+              <p>Web and Android apps, launching together.</p>
+            </li>
+            <li class="rise" style="--i: 6">
+              <div class="timeline__node"></div>
+              <p class="timeline__when">Next</p>
+              <h3>Open beta</h3>
+              <p>Open to every student, with more careers in the catalogue.</p>
+            </li>
+            <li class="rise" style="--i: 7">
+              <div class="timeline__node"></div>
+              <p class="timeline__when">Later</p>
+              <h3>AI career guide</h3>
+              <p>Ask anything. Answers come from Pathway's sourced data.</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- 08 Team -->
+        <section class="slide s-team" data-seconds="15" aria-label="Our team">
+          <div class="content">
+            <p class="eyebrow rise" style="--i: 0"><span class="eyebrow__num">07</span> Our team</p>
+            <h2 class="h2 rise" style="--i: 1">Meet <em>the team.</em></h2>
+          </div>
+
+          <!-- Filled from scripts/team.js -->
+          <div class="team" id="team"></div>
+        </section>
+
+        <!-- 09 Demo hand-off -->
+        <section class="slide s-demo" data-theme="dark" data-chrome="none" data-seconds="5" aria-label="Live demo">
+          <div class="s-demo__grid">
+            <div class="s-demo__panel">
+              <img class="s-demo__mark rise" style="--i: 0" src="assets/img/logo-mark-green.svg" alt="" />
+              <h2 class="h1 rise" style="--i: 1">Let's see it in action.</h2>
+              <p class="s-demo__sub rise" style="--i: 2">Live product demo</p>
+              <span class="url-pill rise" style="--i: 3"><i></i>path-way.app</span>
+            </div>
+          </div>
+          <img class="s-demo__book" src="assets/img/decor-book.webp" alt="" aria-hidden="true" />
+          <img class="s-demo__pencils" src="assets/img/decor-pencils.webp" alt="" aria-hidden="true" />
+        </section>
+
+        <!-- Deck chrome -->
+        <div class="chrome" aria-hidden="true">
+          <img class="chrome__logo chrome__logo--ink" src="assets/img/logo-nav.svg" alt="" />
+          <img class="chrome__logo chrome__logo--white" src="assets/img/logo-white.svg" alt="" />
+          <div class="chrome__count"><b id="count-current">01</b> / <span id="count-total">09</span></div>
+          <div class="chrome__progress" id="progress"></div>
+        </div>
+      </div>
+    </main>
+
+    <div class="timer" id="timer" aria-live="off">
+      <span id="timer-total">0:00 / 2:00</span>
+      <span class="timer__slide" id="timer-slide"></span>
+    </div>
+
+    <p class="hint" id="hint">
+      <kbd>←</kbd> <kbd>→</kbd> navigate · <kbd>F</kbd> fullscreen · <kbd>T</kbd> timer
+    </p>
+
+    <script src="scripts/team.js"></script>
+    <script src="scripts/deck.js"></script>
+  </body>
+</html>

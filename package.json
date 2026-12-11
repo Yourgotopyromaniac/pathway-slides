@@ -1,0 +1,13 @@
+{
+  "name": "pathway-slides",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Pathway pitch deck: 2-minute slides that lead into the product demo",
+  "scripts": {
+    "dev": "vite --open",
+    "present": "vite --open --host"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
